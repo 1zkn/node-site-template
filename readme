@@ -1,0 +1,44 @@
+# mood-tracker
+
+> Yet another project I'll probably abandon, but at least this time I have a template ready.
+
+## What is this?
+
+This is my personal boilerplate for a mood tracking dashboard because I got tired of recreating the same basic setup every time I get the urge to track my emotional oscillations.
+
+It's literally just:
+- Node + Express
+
+
+## Why does this exist?
+
+Because my attention is an oscillating function and I've started this project 3 times already. Now when I inevitably come back to it in 2 weeks, I won't have to spend 2 hours setting up the database schema again.
+
+## Usage
+```bash
+npm install
+npm run dev
+```
+
+That's it. The SQLite database gets created automatically on first run.
+
+
+
+## Future plans (aka things I'll never do)
+
+- [ ] SQLite (because I don't want to deal with PostgreSQL setup for a personal project)
+- [ ] Basic CRUD operations
+- [ ] Some half-baked chart idea I'll implement later
+- [ ] Actually implement the frontend
+- [ ] Add authentication (lol why, it's just me)
+- [ ] Deploy somewhere
+- [ ] Use it consistently for more than a week
+- [ ] Add those fancy data visualizations I saw on Reddit
+
+## License
+
+Do whatever you want with this. I probably won't even finish it anyway.
+
+---
+
+*Made with procrastination instead of studying for Fondamenti di Informatica*
